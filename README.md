@@ -18,11 +18,6 @@ Convergence is engaged in the creation, development, and research of executive a
 | AI for Everyday Life | Executive AI systems oriented toward improving the quality of daily life and addressing the practical needs of people in society |
 | AI for Industry | Executive AI systems oriented toward the industrial world and its operational requirements |
 
----
-
-## Notice
-
-No further details are disclosed at this stage.
 
 ---
 
