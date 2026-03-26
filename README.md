@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/convergence-human-technology/applied-ai-research/raw/main/cover-convergence-applied-a.png" alt="Research and development of executive AI systems for everyday life and industrial environments" width="100%" height="100%">
+</p>
+
 # Applied AI Research
 Research and development of executive AI systems for everyday life and industrial environments.
 
